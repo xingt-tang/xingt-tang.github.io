@@ -103,7 +103,7 @@ export const teaching = [
 export const service = {
   leadership: {
     label: "Senior Area Chair / Area Chair",
-    items: ["KDD 2025, 2026, 2027", "ICLR 2026, 2027", "NeurIPS 2026", "ICASSP 2026"],
+    items: ["KDD 2025, 2026, 2027", "ICML 2027", "ICLR 2026, 2027", "NeurIPS 2026", "ICASSP 2026, 2027"],
   },
   programCommittee: [
     {
