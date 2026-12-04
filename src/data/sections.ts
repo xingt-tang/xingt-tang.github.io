@@ -24,7 +24,7 @@ export const group: { name: string; categories: GroupCategory[] } = {
       people: [
         {
           name: "Yuhao Wu",
-          note: ["co-supervised with Prof. Dugang Liu", "WISE 2026"],
+          note: ["co-supervised with Prof. Dugang Liu", "WISE 2026, WSDM 2027, AAAI 2027"],
         },
         {
           name: "Haoran Wang",
@@ -64,20 +64,24 @@ export const group: { name: string; categories: GroupCategory[] } = {
         { name: "Peipeng Zhang" },
         { name: "Zhuanglin Chen" },
         { name: "Xiongfeng Shan" },
+        { name: "Xi Yu" },
       ],
     },
     {
       label: "Alumni",
       people: [
         { name: "Jingyang Bin", note: "RecSys 2026, CIKM 2026, KDD 2026" },
-        { name: "Hanchong Chen", note: "now at The Hong Kong Polytechnic University" },
+        {
+          name: "Hanchong Chen",
+          note: ["now at The Hong Kong Polytechnic University", "WSDM 2027, AAAI 2027"],
+        },
       ],
     },
     {
       label: "Off-Campus Collaborators",
       people: [
         { name: "Prof. Dugang Liu", href: "https://dgliu.github.io", note: "Shenzhen University" },
-        { name: "Dr. Fuyuan Lyu", href: "https://fuyuanlyu.github.io", note: "Vatic Labs" },
+        { name: "Dr. Fuyuan Lyu", href: "https://fuyuanlyu.github.io", note: "JP Morgan" },
         { name: "Dr. Shiwei Li", href: "https://leopold1423.github.io/", note: "Tongyi Lab" },
         {
           name: "Dr. Ziqiang Cui",
