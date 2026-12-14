@@ -46,6 +46,9 @@ export const ccfRanksByPublicationKey: Partial<Record<string, CcfRank>> = {
   optinter: "A",
 
   // CCF B
+  OneValueMultipleViews: "B",
+  HierarchicalDifferentiatedSharing: "B",
+  CFIM: "B",
   LLMPRIT: "B",
   ReAd: "B",
   CARR: "B",
