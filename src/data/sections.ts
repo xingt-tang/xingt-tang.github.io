@@ -52,10 +52,8 @@ export const group: { name: string; categories: GroupCategory[] } = {
           name: "Hailong Qi",
           note: "co-supervised with Prof. Dugang Liu",
         },
-        {
-          name: "Yonglin Wei",
-          note: "co-supervised with Prof. Dugang Liu",
-        },
+        { name: "Ziying Liu" },
+        { name: "Xiaolong Zheng" },
       ],
     },
     {
@@ -99,8 +97,7 @@ export const group: { name: string; categories: GroupCategory[] } = {
 };
 
 export const teaching = [
-  { term: "Fall 2025", course: "Fundamentals of Programming Languages" },
-  { term: "Spring 2026", course: "Python Programming" },
+  { term: "Fall 2025, 2026", course: "Fundamentals of Programming Languages" },
   { term: "Fall 2026", course: "Machine Learning System" },
 ] as const;
 
