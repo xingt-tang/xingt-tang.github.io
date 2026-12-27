@@ -10,6 +10,9 @@ export type CcfRank = "A" | "B" | "C";
  */
 export const ccfRanksByPublicationKey: Partial<Record<string, CcfRank>> = {
   // CCF A
+  CollaborativeVectorMemory: "A",
+  StablePreferenceDistillation: "A",
+  "MMCTR-Bench": "A",
   ARTS: "A",
   ams: "A",
   halluciation: "A",
