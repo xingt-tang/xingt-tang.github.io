@@ -13,6 +13,8 @@ export const ccfRanksByPublicationKey: Partial<Record<string, CcfRank>> = {
   CollaborativeVectorMemory: "A",
   StablePreferenceDistillation: "A",
   "MMCTR-Bench": "A",
+  OptimizingFeaturePrecision: "A",
+  LookingFarther: "A",
   ARTS: "A",
   ams: "A",
   halluciation: "A",
